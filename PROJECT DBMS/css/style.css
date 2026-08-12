@@ -1,0 +1,332 @@
+/* ============================================================
+   style.css - ReliefLinkBD সিম্পল ডিজাইন
+   ============================================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", "Noto Sans Bengali", Arial, sans-serif;
+    background-color: #f4f6f5;
+    color: #2c2c2c;
+}
+
+/* ---------- Top Navigation ---------- */
+.navbar {
+    background-color: #1d9e75;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.navbar h1 {
+    font-size: 20px;
+}
+
+.navbar nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    background-color: rgba(255,255,255,0.2);
+}
+
+/* ---------- Layout ---------- */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.page-title {
+    font-size: 22px;
+    margin-bottom: 18px;
+    color: #1d1d1d;
+    border-left: 5px solid #1d9e75;
+    padding-left: 10px;
+}
+
+/* ---------- Dashboard Cards ---------- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    border-top: 4px solid #1d9e75;
+}
+
+.card.orange { border-top-color: #d85a30; }
+.card.blue   { border-top-color: #378add; }
+.card.gray   { border-top-color: #888780; }
+
+.card .number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1d1d1d;
+}
+
+.card .label {
+    font-size: 13px;
+    color: #666;
+    margin-top: 4px;
+}
+
+/* ---------- Forms ---------- */
+.form-box {
+    background: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    max-width: 650px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #1d9e75;
+}
+
+.btn {
+    background-color: #1d9e75;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #177f5e;
+}
+
+.alert-success {
+    background: #e3f7ee;
+    color: #1d7a56;
+    padding: 10px 14px;
+    border-radius: 5px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    border: 1px solid #b7e6d2;
+}
+
+.alert-error {
+    background: #fdeceb;
+    color: #b3412f;
+    padding: 10px 14px;
+    border-radius: 5px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    border: 1px solid #f3c3bb;
+}
+
+/* ---------- Tables ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+thead {
+    background-color: #2c2c2c;
+    color: #fff;
+}
+
+th, td {
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+    background-color: #f6faf8;
+}
+
+.badge {
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    color: #fff;
+}
+
+.badge-high   { background-color: #d85a30; }
+.badge-medium { background-color: #e0a530; }
+.badge-low    { background-color: #1d9e75; }
+.badge-active { background-color: #1d9e75; }
+.badge-inactive { background-color: #999; }
+
+.top-actions {
+    margin-bottom: 16px;
+}
+
+.top-actions a {
+    display: inline-block;
+    background-color: #378add;
+    color: #fff;
+    padding: 9px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.top-actions a:hover {
+    background-color: #2c6fb3;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    color: #888;
+}
+
+/* ============================================================
+   নতুন সংযোজন: Login/Register পেজ + Navbar user info + Volunteer/Camp/Search পেজ
+   ============================================================ */
+
+.auth-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d9e75, #2c2c2c);
+}
+
+.auth-box {
+    background: #fff;
+    padding: 32px 36px;
+    border-radius: 10px;
+    width: 380px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    font-size: 13px;
+}
+
+.navbar-user small {
+    opacity: 0.85;
+}
+
+.logout-link {
+    background-color: rgba(255,255,255,0.2);
+    color: #fff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.logout-link:hover {
+    background-color: rgba(255,255,255,0.35);
+}
+
+.navbar {
+    flex-wrap: wrap;
+    row-gap: 8px;
+}
+
+.btn-danger {
+    background-color: #d85a30;
+    color: #fff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-danger:hover {
+    background-color: #b8492a;
+}
+
+.search-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+.search-box select,
+.search-box input {
+    padding: 9px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.detail-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    margin-top: 16px;
+}
+
+.detail-row {
+    display: flex;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.detail-row .d-label {
+    width: 200px;
+    color: #666;
+}
+
+.detail-row .d-value {
+    font-weight: 600;
+    color: #222;
+}
